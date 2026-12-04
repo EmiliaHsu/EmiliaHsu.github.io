@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Tags on 艾蜜莉的奇幻部落格</title>
+		<link>https://EmiliaHsu.github.io/tags/</link>
+		<description>Recent content in Tags on 艾蜜莉的奇幻部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-TW</language>
+		
+		
+		
+		
+			<lastBuildDate>Fri, 04 Dec 2026 14:48:47 +0800</lastBuildDate>
+		
+			<atom:link href="https://EmiliaHsu.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title> 註冊</title>
+				<link>https://EmiliaHsu.github.io/tags/-%E8%A8%BB%E5%86%8A/</link>
+				<pubDate>Fri, 04 Dec 2026 14:48:47 +0800</pubDate>
+				<guid>https://EmiliaHsu.github.io/tags/-%E8%A8%BB%E5%86%8A/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Muse</title>
+				<link>https://EmiliaHsu.github.io/tags/muse/</link>
+				<pubDate>Fri, 04 Dec 2026 14:48:47 +0800</pubDate>
+				<guid>https://EmiliaHsu.github.io/tags/muse/</guid>
+				<description></description>
+			</item>
+	</channel>
+</rss>
