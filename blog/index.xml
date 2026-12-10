@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 04 Dec 2026 14:48:47 +0800</lastBuildDate>
+			<lastBuildDate>Thu, 10 Dec 2026 08:55:00 +0800</lastBuildDate>
 		
 			<atom:link href="https://EmiliaHsu.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>muse</title>
+				<link>https://EmiliaHsu.github.io/blog/musetaiwan/</link>
+				<pubDate>Thu, 10 Dec 2026 08:55:00 +0800</pubDate>
+				<guid>https://EmiliaHsu.github.io/blog/musetaiwan/</guid>
+				<description>&lt;h1 id=&#34;muse&#34;&gt;Muse&lt;/h1&gt;&#xA;&lt;h2 id=&#34;如何註冊&#34;&gt;如何註冊&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;操作步驟：&#xA;&lt;ol&gt;&#xA;&lt;li&gt;開啟 &lt;a href=&#34;http://muse.ai&#34;&gt;http://muse.ai&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;按照步驟註冊&lt;/li&gt;&#xA;&lt;li&gt;按右上禮物/邀請&lt;/li&gt;&#xA;&lt;li&gt;推薦代碼：9OSK9Z&#xA;記得在註冊後 48 小時內兌換，雙方都能獲得 10 億 Muse 權杖！&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://EmiliaHsu.github.io/images/muse.jpg&#34; alt=&#34;muse&#34;&gt;&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>muse</title>
 				<link>https://EmiliaHsu.github.io/blog/muse/</link>
